@@ -206,6 +206,7 @@ class DPCalendar extends CMSPlugin implements SubscriberInterface
             $categories = $component->getCategory($options);
         }
         $cc = ($caid == 1) ? 'root' : $caid;
+        $tparent = null;
         if (isset($categories))
             $tparent = $categories->get($cc);
         if (is_object($tparent)) {
