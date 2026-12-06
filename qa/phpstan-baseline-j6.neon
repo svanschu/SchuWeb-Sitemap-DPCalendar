@@ -1,0 +1,37 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Access to an undefined property Joomla\\CMS\\Categories\\CategoryNode\:\:\$modified\.$#'
+			identifier: property.notFound
+			count: 1
+			path: ../src/dpcalendar/src/Extension/DPCalendar.php
+
+		-
+			message: '#^Method SchuWeb\\Plugin\\SchuWeb_Sitemap\\DPCalendar\\Extension\\DPCalendar\:\:onGetTree\(\) with return type void returns bool\|null but should not return anything\.$#'
+			identifier: return.void
+			count: 1
+			path: ../src/dpcalendar/src/Extension/DPCalendar.php
+
+		-
+			message: '#^Method SchuWeb\\Plugin\\SchuWeb_Sitemap\\DPCalendar\\Extension\\DPCalendar\:\:onGetTree\(\) with return type void returns null but should not return anything\.$#'
+			identifier: return.void
+			count: 2
+			path: ../src/dpcalendar/src/Extension/DPCalendar.php
+
+		-
+			message: '#^PHPDoc tag @param has invalid value \(MenuItemPrepareEvent  Event object\)\: Unexpected token "Event", expected variable at offset 168 on line 5$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: ../src/dpcalendar/src/Extension/DPCalendar.php
+
+		-
+			message: '#^PHPDoc tag @param has invalid value \(TreePrepareEvent  Event object\)\: Unexpected token "Event", expected variable at offset 84 on line 4$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: ../src/dpcalendar/src/Extension/DPCalendar.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$catid$#'
+			identifier: parameter.notFound
+			count: 1
+			path: ../src/dpcalendar/src/Extension/DPCalendar.php
