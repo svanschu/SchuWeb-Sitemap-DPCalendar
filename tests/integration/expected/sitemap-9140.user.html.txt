@@ -1,0 +1,9 @@
+# SW Test DPCalendar
+SW DPCalendar -> /index.php/sw-dpcalendar-menu
+  SW DPC Public -> /index.php/sw-dpcalendar-menu
+    SW Event Public -> /index.php/sw-dpcalendar-menu/sw-event-public
+    SW Event Registered -> /index.php/sw-dpcalendar-menu/sw-event-registered
+    SW DPC Child -> /index.php/sw-dpcalendar-menu
+      SW Event In Child -> /index.php/sw-dpcalendar-menu/sw-event-in-child
+  SW DPC Registered -> /index.php/sw-dpcalendar-menu
+    SW Event In Reg Cal -> /index.php/sw-dpcalendar-menu/sw-event-in-reg-cal

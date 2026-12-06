@@ -1,0 +1,3 @@
+{BASE}/index.php/sw-dpcalendar-menu | changefreq=weekly | priority=0.5
+{BASE}/index.php/sw-dpcalendar-menu/sw-event-public | changefreq=weekly | priority=0.5
+{BASE}/index.php/sw-dpcalendar-menu/sw-event-in-child | changefreq=weekly | priority=0.5
