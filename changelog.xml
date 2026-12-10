@@ -2,6 +2,26 @@
     <changelog>
         <element>schuweb_sitemap_dpcalendar</element>
         <type>component</type>
+        <version>5.2.3</version>
+        <fix>
+            <item>fix unpublished and non-public calendars and events listed in the sitemap (security)</item>
+            <item>fix sitemap failing with DPCalendar 8 on Joomla 4</item>
+            <item>fix possibly undefined variable when the calendar categories can't be loaded</item>
+        </fix>
+        <addition>
+            <item>add Joomla 6 support</item>
+        </addition>
+        <change>
+        </change>
+        <remove>
+        </remove>
+        <note>
+            <item>requires PHP 8.1 or newer</item>
+        </note>
+    </changelog>
+    <changelog>
+        <element>schuweb_sitemap_dpcalendar</element>
+        <type>component</type>
         <version>5.2.2</version>
         <fix>
         </fix>
